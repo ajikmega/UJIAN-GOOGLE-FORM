@@ -610,7 +610,7 @@ export default function AdminPanel({
       setIsAuthenticated(true);
       setAuthError('');
     } else {
-      setAuthError('PIN / Password admin salah! Coba gunakan "admin"');
+      setAuthError('Password salah');
     }
   };
 

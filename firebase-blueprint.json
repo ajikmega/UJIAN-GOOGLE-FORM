@@ -1,0 +1,106 @@
+{
+  "entities": {
+    "cbt_classes": {
+      "title": "Classes",
+      "description": "Master data list for school classes",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "code": { "type": "string" }
+      },
+      "required": ["id", "name", "code"]
+    },
+    "cbt_majors": {
+      "title": "Majors",
+      "description": "Master data list for majors",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "code": { "type": "string" }
+      },
+      "required": ["id", "name", "code"]
+    },
+    "cbt_exams": {
+      "title": "Exams",
+      "description": "Scheduled exam sessions and links",
+      "properties": {
+        "id": { "type": "string" },
+        "classLevel": { "type": "string" },
+        "majorId": { "type": "string" },
+        "subject": { "type": "string" },
+        "durationMinutes": { "type": "number" },
+        "tokenRequired": { "type": "boolean" },
+        "tokenValue": { "type": "string" },
+        "redirectUrl": { "type": "string" },
+        "isActive": { "type": "boolean" },
+        "date": { "type": "string" },
+        "targetClasses": { "type": "array", "items": { "type": "string" } },
+        "targetMajors": { "type": "array", "items": { "type": "string" } },
+        "sessions": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["id", "subject", "redirectUrl"]
+    },
+    "cbt_templates": {
+      "title": "Templates",
+      "description": "Bank templates for exams",
+      "properties": {
+        "id": { "type": "string" },
+        "subject": { "type": "string" },
+        "durationMinutes": { "type": "number" },
+        "redirectUrl": { "type": "string" },
+        "targetClasses": { "type": "array", "items": { "type": "string" } },
+        "targetMajors": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["id", "subject", "redirectUrl"]
+    },
+    "cbt_settings": {
+      "title": "Settings",
+      "description": "System configuration and session tokens",
+      "properties": {
+        "schoolName": { "type": "string" },
+        "academicYear": { "type": "string" },
+        "isSystemOnline": { "type": "boolean" },
+        "adminPassword": { "type": "string" },
+        "examNameShort": { "type": "string" },
+        "examNameLong": { "type": "string" },
+        "logoUrl": { "type": "string" },
+        "sessionTokens": { "type": "object" },
+        "sessionTokensRequired": { "type": "object" }
+      },
+      "required": ["schoolName", "academicYear"]
+    },
+    "cbt_checklists": {
+      "title": "Checklists",
+      "description": "Checklist tracking for exam schedules",
+      "properties": {
+        "checkedKeys": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": []
+    },
+    "cbt_schedules": {
+      "title": "Schedules",
+      "description": "Custom schedule items",
+      "properties": {
+        "id": { "type": "string" },
+        "date": { "type": "string" },
+        "day": { "type": "string" },
+        "session": { "type": "number" },
+        "time": { "type": "string" },
+        "classX": { "type": "string" },
+        "classXI": { "type": "string" },
+        "classXII": { "type": "string" }
+      },
+      "required": ["id"]
+    },
+    "cbt_sessions": {
+      "title": "Sessions",
+      "description": "Exam sessions master list and time configuration",
+      "properties": {
+        "id": { "type": "number" },
+        "name": { "type": "string" },
+        "time": { "type": "string" }
+      },
+      "required": ["id", "name"]
+    }
+  }
+}

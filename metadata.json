@@ -1,0 +1,6 @@
+{
+  "name": "Asesmen Sekolah",
+  "description": "Aplikasi Portal Asesmen Sekolah untuk SMK Muhammadiyah Kalibawang terintegrasi dengan pengamanan token dan pengalihan lembar ujian Google Form.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
